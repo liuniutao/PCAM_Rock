@@ -1,0 +1,7 @@
+train: D:\postgraduate\research\yolo\rock 3.v9i.yolov11\train  # train images (relative to 'path') 4 images
+val: D:\postgraduate\research\yolo\rock 3.v9i.yolov11\valid  # val images (relative to 'path') 4 images
+
+nc: 1
+
+# class names
+names: ['rock']
