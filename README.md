@@ -4,6 +4,10 @@ This repository contains the rock detection network, rock distribution data, pan
 
 **Intelligent Rock Detection System for Chang’e-4 Panoramic Images and Multi-Source Remote Sensing Fusion Analysis**
 
+**Authors:** Yue Xin, Niutao Liu, and Ya-Qiu Jin  
+**Affiliation:** Key Laboratory of Information Science of Electromagnetic Waves, Fudan University  
+**Journal:** ICARUS
+
 The materials support rock detection and spatial analysis along the Yutu-2 rover traverse using Chang’e-4 Panoramic Camera (PCAM) images, together with comparisons against orbital optical and synthetic aperture radar (SAR) observations.
 
 ## Repository Contents
@@ -37,7 +41,7 @@ These images provide a common spatial reference for comparing rover-derived rock
 
 `rock.xlsx` contains the full-traverse rock catalog after spatial deduplication using the method described in the paper.
 
-Repeated detections of the same rock in overlapping images were processed through spatial matching and deduplication. The catalog therefore represents the retained detections rather than the raw sum of detections from individual images.
+Repeated detections of the same rock in overlapping images were processed through spatial matching and deduplication. The catalog represents the retained detections rather than the raw sum of detections from individual images.
 
 ### Terrain Division
 
@@ -48,16 +52,48 @@ Observation site **P0219** (SequenceID `0219`) marks the transition used to dist
 
 This division provides the geographical context for the regional comparisons of rock populations presented in the paper.
 
+## Data Sources
+
+### Mini-RF SAR and LROC Optical Data
+
+The Mini-RF and Lunar Reconnaissance Orbiter Camera (LROC) data products used in this study were obtained from:
+
+- [Planetary Data System (PDS) Geosciences Node](http://pds-geosciences.wustl.edu)
+- [Orbital Data Explorer (ODE)](https://ode.rsl.wustl.edu/moon/mapsearch)
+
+### Optical Maturity Data
+
+The Optical Maturity (OMAT) mosaic was derived from topographically corrected reflectance data acquired by the Multiband Imager onboard the JAXA SELENE/Kaguya mission.
+
+### Chang’e-4 Panoramic Camera Data
+
+The Chang’e-4 Panoramic Camera (PCAM) data were obtained from:
+
+- [China’s Lunar and Planetary Data System (CLPDS)](https://clpds.bao.ac.cn/)
+
+### Derived Rock Catalog
+
+The rock detection network and the derived rock catalog are available in this repository:
+
+- [PCAM_Rock on GitHub](https://github.com/liuniutao/PCAM_Rock)
+
 ## Usage Notes
 
 - Please consult the paper for definitions of the reported quantities and details of detection, geometric projection, mosaicking, and spatial deduplication.
 - The catalog contains rocks detected and retained by the processing workflow. It should not be interpreted as a complete inventory of every physical rock along the traverse.
 - Detection and size estimation are subject to image resolution, viewing geometry, occlusion, and effective image coverage.
+- When using the original mission data, please also acknowledge the corresponding data providers and follow their citation requirements.
 
 ## Citation
 
 If you use the code, datasets, or image products in this repository, please cite the associated paper:
 
-*Intelligent Rock Detection System for Chang’e-4 Panoramic Images and Multi-Source Remote Sensing Fusion Analysis.*
+Xin, Y., Liu, N., and Jin, Y.-Q. *Intelligent Rock Detection System for Chang’e-4 Panoramic Images and Multi-Source Remote Sensing Fusion Analysis*. ICARUS.
 
-Full bibliographic information and a DOI will be added when available.
+Publication year, volume, article number, and DOI will be added when available.
+
+## Acknowledgments
+
+This work was supported in part by the National Natural Science Foundation of China under Grants 62495032 and 62671172, and in part by the Chenguang Program of Shanghai Education Development Foundation and Shanghai Municipal Education Commission.
+
+We acknowledge the PDS Geosciences Node, Orbital Data Explorer, JAXA SELENE/Kaguya mission, and China’s Lunar and Planetary Data System for providing the source data used in this study.
